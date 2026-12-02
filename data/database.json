@@ -1,0 +1,172 @@
+{
+  "users": [
+    {
+      "id": "user-super-admin",
+      "name": "Victor Umoh",
+      "email": "uduakumoh77592@gmail.com",
+      "role": "admin",
+      "title": "ECSA/Team Lead",
+      "status": "active",
+      "phone": "(555) 234-9900",
+      "eligibleStudentsBaseline": 0,
+      "hireDate": "2020-01-01",
+      "createdAt": "2026-01-01T00:00:00Z",
+      "password": "Password123!"
+    }
+  ],
+  "teams": [
+    {
+      "id": "team-ug",
+      "name": "Team Victor",
+      "code": "VIC",
+      "description": "First-time freshmen admissions and high school pipeline engagement",
+      "teamLeadId": "user-super-admin",
+      "teamLeadName": "Victor Umoh",
+      "active": true,
+      "createdAt": "2026-01-10T08:00:00Z"
+    },
+    {
+      "id": "team-grad",
+      "name": "Team Oscar",
+      "code": "OSC",
+      "description": "Master, doctorate, and certificate enrollment counseling",
+      "teamLeadId": "",
+      "teamLeadName": "Oscar",
+      "active": true,
+      "createdAt": "2026-01-10T08:00:00Z"
+    },
+    {
+      "id": "team-online",
+      "name": "Team Zina",
+      "code": "ZIN",
+      "description": "Non-traditional, remote, and adult degree completion programs",
+      "teamLeadId": "",
+      "teamLeadName": "Zina",
+      "active": true,
+      "createdAt": "2026-01-10T08:00:00Z"
+    },
+    {
+      "id": "team-transfer",
+      "name": "Team Arianna",
+      "code": "ARI",
+      "description": "Community college transfer pathways and veterans educational benefits",
+      "teamLeadId": "",
+      "teamLeadName": "Arianna",
+      "active": true,
+      "createdAt": "2026-01-10T08:00:00Z"
+    }
+  ],
+  "windows": [
+    {
+      "id": "win-block-1",
+      "name": "Block 1",
+      "academicTerm": "Block 1",
+      "startDate": "2026-01-05",
+      "endDate": "2026-02-28",
+      "submissionDeadline": "2026-03-05",
+      "status": "active",
+      "notes": "Registration Window — Block 1",
+      "createdAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "win-block-2",
+      "name": "Block 2",
+      "academicTerm": "Block 2",
+      "startDate": "2026-03-01",
+      "endDate": "2026-04-30",
+      "submissionDeadline": "2026-05-05",
+      "status": "active",
+      "notes": "Registration Window — Block 2",
+      "createdAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "win-block-3",
+      "name": "Block 3",
+      "academicTerm": "Block 3",
+      "startDate": "2026-05-01",
+      "endDate": "2026-06-30",
+      "submissionDeadline": "2026-07-05",
+      "status": "active",
+      "notes": "Registration Window — Block 3",
+      "createdAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "win-block-4",
+      "name": "Block 4",
+      "academicTerm": "Block 4",
+      "startDate": "2026-07-01",
+      "endDate": "2026-08-31",
+      "submissionDeadline": "2026-09-05",
+      "status": "active",
+      "notes": "Registration Window — Block 4",
+      "createdAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "win-block-5",
+      "name": "Block 5",
+      "academicTerm": "Block 5",
+      "startDate": "2026-09-01",
+      "endDate": "2026-10-31",
+      "submissionDeadline": "2026-11-05",
+      "status": "active",
+      "notes": "Registration Window — Block 5",
+      "createdAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "win-block-6",
+      "name": "Block 6",
+      "academicTerm": "Block 6",
+      "startDate": "2026-11-01",
+      "endDate": "2026-12-31",
+      "submissionDeadline": "2027-01-05",
+      "status": "active",
+      "notes": "Registration Window — Block 6",
+      "createdAt": "2026-01-01T00:00:00Z"
+    }
+  ],
+  "submissions": [],
+  "officialRegistrations": [],
+  "reconciliations": [
+    {
+      "id": "rec-1796200176936",
+      "reconciledAt": "2026-12-02T08:29:36.936Z",
+      "academicTerm": "Block 1",
+      "totalOfficial": 0,
+      "totalSubmissions": 0,
+      "matchedVerified": 0,
+      "matchedPending": 0,
+      "unmatchedSubmissions": 0,
+      "unattributedOfficial": 0,
+      "duplicateOfficial": 0,
+      "matchRate": 0,
+      "items": []
+    }
+  ],
+  "notifications": [],
+  "auditLogs": [],
+  "settings": {
+    "primaryAttributionRule": "first_touch",
+    "allowHistoricalSubmissions": true,
+    "requireReviewerCommentOnReject": true,
+    "strictDuplicatePrevention": true,
+    "departmentName": "Enrollment Counseling Department",
+    "portalDisplayName": "EC Registration Performance Tracker",
+    "approverEmail": "uduakumoh77592@gmail.com",
+    "autoVerifySubmissions": true,
+    "allowEcSubmissionsToAllBlocks": true,
+    "requireAdditionalNotes": false,
+    "defaultCaseloadBaseline": 60,
+    "outreachChannels": [
+      "Phone Call",
+      "Email",
+      "Text Message",
+      "Virtual Meeting",
+      "In-Person",
+      "Other"
+    ],
+    "showConversionRates": true,
+    "showChannelBreakdown": true,
+    "customFields": []
+  },
+  "accountRequests": []
+}

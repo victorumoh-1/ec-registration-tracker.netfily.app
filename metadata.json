@@ -1,0 +1,6 @@
+{
+  "name": "EC Registration Performance Tracker",
+  "description": "Enrollment Counselor Registration Performance & Attribution System with verification queues, multi-touch attribution, leadership analytics, reconciliation, and audit logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
